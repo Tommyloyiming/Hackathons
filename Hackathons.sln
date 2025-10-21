@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TemperatureConverter", "Tem
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountStrings", "CountStrings\CountStrings.csproj", "{D390F2BE-0D20-4E34-ABE7-1D0ACADE57C8}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuessTheNumber", "GuessTheNumber\GuessTheNumber.csproj", "{B9401BC9-0867-4CE1-99AF-2E352A2BDC44}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{D390F2BE-0D20-4E34-ABE7-1D0ACADE57C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D390F2BE-0D20-4E34-ABE7-1D0ACADE57C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D390F2BE-0D20-4E34-ABE7-1D0ACADE57C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9401BC9-0867-4CE1-99AF-2E352A2BDC44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9401BC9-0867-4CE1-99AF-2E352A2BDC44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9401BC9-0867-4CE1-99AF-2E352A2BDC44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9401BC9-0867-4CE1-99AF-2E352A2BDC44}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
