@@ -79,6 +79,7 @@
             檢查答案.TabIndex = 4;
             檢查答案.Text = "檢查答案";
             檢查答案.UseVisualStyleBackColor = true;
+            檢查答案.Click += 檢查答案_Click;
             // 
             // 放棄重來
             // 
@@ -88,6 +89,7 @@
             放棄重來.TabIndex = 5;
             放棄重來.Text = "放棄重來";
             放棄重來.UseVisualStyleBackColor = true;
+            放棄重來.Click += 放棄重來_Click;
             // 
             // 開始遊戲
             // 
@@ -97,6 +99,7 @@
             開始遊戲.TabIndex = 6;
             開始遊戲.Text = "開始遊戲";
             開始遊戲.UseVisualStyleBackColor = true;
+            開始遊戲.Click += 開始遊戲_Click;
             // 
             // 看答案
             // 
@@ -106,6 +109,7 @@
             看答案.TabIndex = 7;
             看答案.Text = "看答案";
             看答案.UseVisualStyleBackColor = true;
+            看答案.Click += 看答案_Click;
             // 
             // Form1
             // 
