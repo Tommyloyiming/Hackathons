@@ -75,7 +75,7 @@ namespace GuessTheNumber
 
             if (countA == 4)
             {
-                listBox1.Items.Add("恭喜你！成功猜中秘密數字！遊戲結束！");
+                MessageBox.Show("恭喜你！成功猜中秘密數字！遊戲結束！");
                 // TODO: 可能需要在這裡禁用輸入框和「檢查答案」按鈕，
                 //       直到玩家按下「開始遊戲」為止。
             }

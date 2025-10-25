@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountStrings", "CountString
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuessTheNumber", "GuessTheNumber\GuessTheNumber.csproj", "{B9401BC9-0867-4CE1-99AF-2E352A2BDC44}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LifePathNumber", "LifePathNumber\LifePathNumber.csproj", "{75BF0665-D4F3-4BAB-919B-18AD2350BFFE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{B9401BC9-0867-4CE1-99AF-2E352A2BDC44}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B9401BC9-0867-4CE1-99AF-2E352A2BDC44}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B9401BC9-0867-4CE1-99AF-2E352A2BDC44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75BF0665-D4F3-4BAB-919B-18AD2350BFFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75BF0665-D4F3-4BAB-919B-18AD2350BFFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75BF0665-D4F3-4BAB-919B-18AD2350BFFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75BF0665-D4F3-4BAB-919B-18AD2350BFFE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
