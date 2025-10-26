@@ -202,7 +202,7 @@ namespace LifePathNumber
                 // (步驟二)：判斷並解析「星座標題」
                 if (line.Trim().StartsWith("【"))
                 {
-                    // 移除前後的 【】 和空格及後面英文
+                    // 移除前後的 【】 和空格 (及後面英文)
                     string tempConstellation = line.Trim().Replace("【", "").Replace("】", "").Trim();
 
                     // ⭐ 新增：使用空格 Split，並只取第一個部分 (例如：從 "Aries牡羊座 Aries" 中只取 "Aries牡羊座")
